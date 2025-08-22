@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=width-device, scale 1.0">
+        <title>Exercício 3</title>
+        <style>
+            .conteiner{ /*agora o conteiner é o nosso body*/
+                margin: 0 auto;/*centralizar*/
+                margin-top:20px;
+                width:80%;
+                border: 2px solid aquamarine;
+                
+                display:flex;
+                flex-wrap:wrap;
+                flex-grow:1;
+                flex-direction:column; /*os intens dentro dele serão organizados em colunas */
+                justify-content: flex-start; /*as colunas serão alinhadas a esquerda no "eixo x" (main-axis)*/
+                align-items: center;/* os itens serão alinhados no centro no "eixo y" (cross-axis)*/
+            }
+            .seções{ /* as:(3) seções q teremos */
+                border: 2px dotted aqua;
+                width:100%;
+                margin: 0 auto;
+                margin-top:20px;
+                min-height: 100px;
+                align-content: center; /*o conteudo sera centralizado no eixo y*/
+                justify-content:flex-start; /* alinhado a esquerda no eixo X */
+                row-gap:space-evenly;/*sinceramente n acho q esteja fazenu nada pq eu ditei qual a margem ali em cima(margin-top:20px;)mas eu deixei mesmo assim */
+                display:flex;/*pra se ajustar ao navegador*/
+            }
+            #seção1{ /*alterando expecificamente o cabeçalho*/
+                margin-top:0; /*tiro a margem do topo pra encostar na borda do container */
+                display:flex;/*pra se ajustar ao navegador*/
+                align-items: center;
+                flex-shrink: 1;
+                justify-content:flex-end;
+            }
+            @media(max-width: 580px){ /*explicado no exercicio anterior, mas isso aqui é uma bomba n sei como melhorar*/
+                #seção1{
+                    flex-wrap: wrap;
+                }
+            }
+            /*só pq n tem conteudo então eu decretei uma altura pra aparecerem*/
+            #seção2{ 
+                min-height: 225px;
+            }
+            #seção3{
+                min-height: 250px;
+            }
+            .itens{  
+                display:flex; 
+                justify-content: center; 
+                align-items:center;
+                background-color: aliceblue;
+                color:aqua;
+                border: 2px solid aqua;
+                padding: 15px;
+                margin: 8px;
+                width:80px;
+                height:80px;
+            }
+            #item-1{ 
+                margin-right: auto; 
+                background-color: aqua;
+                flex-shrink: 0; 
+            }
+        </style>
+    </head>
+    <body>
+        <div class="conteiner"> <!--a caixa de fora -->
+            <div id="seção1" class="seções"><!--as secões de dentro, essa em especifico o cabeçalho-->
+              <div id="item-1" class="itens"></div> 
+              <!--os itens do cabeçalho-->
+                <div class="itens">menu 1</div> 
+                <div class="itens">menu 2</div>
+                <div class="itens">menu 3</div>
+                <div class="itens">menu 4</div>    
+            </div>
+            <!--as outras seções sem conteudos -->
+            <div id="seção2" class="seções"> </div>
+            <div id="seção3" class="seções"> </div>
+        </div>
+    </body>
+</html>

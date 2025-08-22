@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Exercício 1</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=width-device, initial scale=1.0">
+    <style>
+        .container{
+            margin: 0 auto; /* centraliza o côntainer na pag (horizontalmente)*/
+            background-color:white; /* cor de fundo do côntainer*/
+            width:80%; /* largura de 80% de acordo com o navegador */
+            height:100px; /* altura de 100 pixels*/
+            margin-top:20px; /* a margem do topo para o côntainer n ficar muito colado em cima */
+            padding:10px; /* para os intens dentro do container n tocarem nas bordas dele */
+            border: 2px solid aqua; /* o tamanho da borda o estilo e sua cor */ 
+
+            /* para que os intens sejam ajustados quando o tamanho do navegador mudar e tal, devo dizer que eu só coloquei isso por conta de um vídeo (https://www.youtube.com/watch?v=XImORa5Tpx4) */
+            flex-wrap:wrap; 
+            justify-content:flex-start;
+            flex:auto;
+            word-break:break-all;
+            overflow-wrap: break-word;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="texto" style="color:aqua"> 
+           côntainer com 80% e centralizado horizontalmente
+        </div>
+    </div>
+</body>
+</html>

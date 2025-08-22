@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=width-device, scale 1.0">
+        <title> Exercício 2</title>
+        <style>
+            .itens{ /* uma nova classe para os navegadores*/ 
+                display:flex; 
+                justify-content: center; /* centralizando os nomes e tals */
+                align-items:center;
+                background-color: aliceblue;
+                color:aqua;
+                border: 2px solid aqua;
+                padding: 15px;
+                margin: 8px;
+                width:80px;
+                height:80px;
+            }
+            #item-1{ /* uma excessão da classe de items onde me refiro a um dos objetos em específico para fazer dele a logo*/
+                margin-right: auto; /* diferente dos outros itens ele vai se alinhar a esquerda*/ 
+                background-color: aqua;
+                flex-shrink: 0; /* ele n vai ajusta ao tamanho d pag pra evitar distorção da logo */
+            }
+            .container{  /* eu explique no exercício anterior mas houve alterações sendo elas: tirei a altura para vira flex; alterei justificação para ficorem à direita; tirei as medidas para impedir overflow pq n sei se tava funcionando sinceramente  */
+                margin: 0 auto; 
+                background-color:white; 
+                width:80%;  
+                margin-top:20px; 
+                padding:10px; 
+                border: 2px solid aqua; 
+                
+                display:flex;
+                align-items: center;
+                flex-shrink: 1;
+                min-width:479px; 
+                justify-content:flex-end;
+            }
+            @media(max-width: 580px){ /* para quando chegar o min do tamanho dos itens ao inves de Shrink ele vai pra Wrap*/
+                .container{
+                    flex-wrap: wrap;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div id="item-1" class="itens">  </div> <!--o objeto da logo -->
+            <div class="itens">menu 1</div> <!--os objetos para navegação -->
+            <div class="itens">menu 2</div>
+            <div class="itens">menu 3</div>
+            <div class="itens">menu 4</div>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,115 @@
+<!--eu percebi que os meus exercicios anteriores meio que já se classificavam com a questão de mudança de tamanho e tals então eu só vou tentar mudar algumas formas que eu acho que vá ser mais divertidas -->
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=width-device, scale 1.0">
+        <title>Exercício 3</title>
+        <style>
+            .conteiner{ 
+                margin: 0 auto;
+                margin-top:20px;
+                width:80%;
+                border: 2px solid lightgray;
+                
+                display:flex;
+                flex-wrap:wrap;
+                flex-grow:1;
+                flex-direction:column; 
+                justify-content: flex-start; 
+                align-items: center;
+            }
+            .seções{ 
+                border: 2px dotted aqua;
+                width:100%;
+                margin: 0 auto;
+                margin-top:20px;
+                min-height: 100px;
+                align-content: center; 
+                justify-content:flex-start; 
+                row-gap:space-evenly;
+                display:flex;
+            }
+            #seção1{ 
+                margin-top:0; 
+                display:flex;
+                align-items: center;
+                flex-shrink: 1;
+                justify-content:flex-end;
+            }
+            @media(max-width: 580px){ 
+                #item-1{ /*agr a logo simplismente morre quando o navegador fica menor q 580*/
+                    display:none;
+                }
+                #seção1{ /*e o alinhamento dos menus ficam centralizados */
+                    justify-content:center;
+                }
+            }
+            #seção2{ 
+                min-height: 225px;
+                display:flex;
+                align-content:space-evenly; 
+                
+                justify-content: center; 
+                align-items:flex-start;
+                gap:20px;
+                
+            }
+            .colunas{ 
+                margin-top:20px;
+                border: 2px solid aquamarine;
+                min-height: 100px;
+                padding:15px;
+                width: 30%;
+            }
+            #coluna2{ 
+                height:150px;
+            }
+            @media(max-width: 580px){ 
+                #seção2{  /*as colunas ficam no centro */
+                    align-items: center;
+                }
+                #coluna1{ /*essa coluna em especifico vai de vasco*/
+                    display: none;
+                }
+            }
+            #seção3{
+                min-height: 250px;
+            }
+            .itens{  
+                display:flex; 
+                justify-content: center; 
+                align-items:center;
+                background-color: aliceblue;
+                color:aqua;
+                border: 2px solid aqua;
+                padding: 15px;
+                margin: 8px;
+                width:80px;
+                height:80px;
+            }
+            #item-1{ 
+                margin-right: auto; 
+                background-color: aqua;
+                flex-shrink: 0; 
+            }
+        </style>
+    </head>
+    <body>
+        <div class="conteiner">
+            <div id="seção1" class="seções">
+              <div id="item-1" class="itens"></div> 
+                <div id="item2" class="itens">menu 1</div> 
+                <div id="item3"class="itens">menu 2</div>
+                <div id="item4"class="itens">menu 3</div>
+                <div id="item5"class="itens">menu 4</div>    
+            </div>
+            <div id="seção2" class="seções">
+                <div id="coluna1" class="colunas"></div> 
+                <div id="coluna2" class="colunas"></div>
+                <div id="coluna3" class="colunas"></div>
+            </div>
+            <div id="seção3" class="seções"> </div>
+        </div>
+    </body>
+</html> <!--é isso nada muito dramatico pq eu n to querendo repensar o codigo todo -->

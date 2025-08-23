@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=width-device, scale 1.0">
+        <title>Exercício 3</title>
+        <style>
+            .conteiner{ 
+                margin: 0 auto;
+                margin-top:20px;
+                width:80%;
+                border: 2px solid lightgray;
+                
+                display:flex;
+                flex-wrap:wrap;
+                flex-grow:1;
+                flex-direction:column; 
+                justify-content: flex-start; 
+                align-items: center;
+            }
+            .seções{ 
+                border: 2px dotted aqua;
+                width:100%;
+                margin: 0 auto;
+                margin-top:20px;
+                min-height: 100px;
+                align-content: center; 
+                justify-content:flex-start; 
+                row-gap:space-evenly;
+                display:flex;
+            }
+            #seção1{ 
+                margin-top:0; 
+                display:flex;
+                align-items: center;
+                flex-shrink: 1;
+                justify-content:flex-end;
+            }
+            @media(max-width: 580px){ 
+                #seção1{
+                    flex-wrap: wrap;
+                }
+            }
+            
+            #seção2{ /*ajustando a seção 2 para receber as suas informações*/
+                min-height: 225px;/*tamanho minimo da seção*/
+                display:flex;
+                align-content:space-evenly; /*novamente sem funcionar pq eu n sei fz funcionar */
+                /*alinhando para que fiquem centralizados no eixo y da seção mas alinhados a esquerda no eixo x*/
+                justify-content: center; 
+                align-items:flex-start;
+                gap:20px;
+                
+            }
+            .colunas{ /*as colunas */
+                margin-top:20px;/*criando o gap do topo pra n se encostarem */
+                border: 2px solid aquamarine;
+                min-height: 100px;
+                padding:15px;
+                width: 30%;
+            }
+            #coluna2{ /* a coluna dois em especifico vai ser mais alta */
+                height:150px;
+            }
+            @media(max-width: 700px){ /*se ajusta para coluna quando o navegador ficar menor */
+                #seção2{
+                    flex-direction: column;
+                }
+            }
+            #seção3{
+                min-height: 250px;
+            }
+            .itens{  
+                display:flex; 
+                justify-content: center; 
+                align-items:center;
+                background-color: aliceblue;
+                color:aqua;
+                border: 2px solid aqua;
+                padding: 15px;
+                margin: 8px;
+                width:80px;
+                height:80px;
+            }
+            #item-1{ 
+                margin-right: auto; 
+                background-color: aqua;
+                flex-shrink: 0; 
+            }
+        </style>
+    </head>
+    <body>
+        <div class="conteiner">
+            <div id="seção1" class="seções">
+              <div id="item-1" class="itens"></div> 
+                <div class="itens">menu 1</div> 
+                <div class="itens">menu 2</div>
+                <div class="itens">menu 3</div>
+                <div class="itens">menu 4</div>    
+            </div>
+            <div id="seção2" class="seções"><!-- a seção dois agr com conteudos-->
+                <div id="coluna1" class="colunas"></div> 
+                <div id="coluna2" class="colunas"></div>
+                <div id="coluna3" class="colunas"></div>
+            </div>
+            <div id="seção3" class="seções"> </div>
+        </div>
+    </body>
+</html>
